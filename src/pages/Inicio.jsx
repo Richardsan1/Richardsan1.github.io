@@ -24,9 +24,9 @@ export default function Inicio() {
                     <li key={post.to}>
                         <Link
                             to={post.to}
-                            className="flex items-baseline gap-4 rounded-md border border-[#CCBAA6] bg-[#E0CDBE] px-4 py-3 transition-colors hover:bg-[#CCBAA6] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#A39082]"
+                            className="flex items-baseline gap-4 rounded-md border border-[#26354B] bg-[#121F33] px-4 py-3 transition-colors hover:bg-[#1B2B43] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#55E6C1]"
                         >
-                            <span className="font-mono text-sm text-[#A39082]">{String(i + 1).padStart(2, "0")}</span>
+                            <span className="font-mono text-sm text-[#55D6C1]">{String(i + 1).padStart(2, "0")}</span>
                             <span>
                                 <span className="block font-semibold">{post.titulo}</span>
                                 <span className="block text-sm">{post.resumo}</span>
