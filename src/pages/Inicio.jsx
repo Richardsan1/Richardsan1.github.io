@@ -8,6 +8,7 @@ export default function Inicio() {
             <ul>
                 <li><Link to="/blog1">O que eu achava que era computação visual?</Link></li>
                 <li><Link to="/blog2">Discretização de imagens</Link></li>
+                <li><Link to="/blog3">Intensidade de imagens</Link></li>
             </ul>
         </div>
     );
