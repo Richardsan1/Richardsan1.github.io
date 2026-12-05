@@ -4,6 +4,7 @@ import './index.css'
 import { BrowserRouter, Routes, Route } from "react-router";
 import Inicio from './pages/Inicio';
 import Template from './template/template';
+import Blog1 from './pages/blog1';
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
@@ -11,7 +12,7 @@ createRoot(document.getElementById('root')).render(
       <Routes>
       <Route path="/" element={<Template />}>
         <Route path="/" element={<Inicio />} />
-        {/* <Route path="/blog1" element={<Inicio />} /> */}
+        <Route path="/blog1" element={<Blog1 />} />
       </Route>
       
     </Routes>
