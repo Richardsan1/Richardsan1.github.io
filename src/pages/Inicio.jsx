@@ -9,6 +9,11 @@ export default function Inicio() {
                 <li><Link to="/blog1">O que eu achava que era computação visual?</Link></li>
                 <li><Link to="/blog2">Discretização de imagens</Link></li>
                 <li><Link to="/blog3">Intensidade de imagens</Link></li>
+                <li><Link to="/blog4">Filtragem espacial</Link></li>
+                <li><Link to="/blog5">Detecção de bordas</Link></li>
+                <li><Link to="/blog6">Domínio da frequência</Link></li>
+                <li><Link to="/blog7">Pipeline gráfica</Link></li>
+                <li><Link to="/blog8">O que eu aprendi com computação visual</Link></li>
             </ul>
         </div>
     );
