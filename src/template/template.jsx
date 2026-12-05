@@ -8,7 +8,7 @@ export default function Template() {
                 </div>
                 <div className="flex items-center gap-2">
                     <Link className="rounded-md px-3 py-2 text-sm font-medium transition-colors hover:bg-[#CCBAA6] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#A39082]" to="/">Inicio</Link>
-                    <Link className="rounded-md px-3 py-2 text-sm font-medium transition-colors hover:bg-[#CCBAA6] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#A39082]" to="/blog1">?</Link>
+                    <Link className="rounded-md px-3 py-2 text-sm font-medium transition-colors hover:bg-[#CCBAA6] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#A39082]" to="https://github.com/richardsan1/richardsan1.github.io" target="_blank" rel="noopener noreferrer">Github</Link>
                 </div>
             </header>
             <main className="flex flex-1 flex-col items-center  px-6 py-12">

@@ -1,3 +1,5 @@
+import Musica from "./Musicas";
+
 export default function Blog8() {
     return (
         <div className="max-w-1/2 w-auto space-y-2">
@@ -5,6 +7,7 @@ export default function Blog8() {
             <p>Tive muita dificuldade com a parte matemática da matéria, porque tenho dificuldade de memorizar fórmulas, mas os conceitos gerais eu consegui aprender, e cara, as abstrações que existem para conseguir tratar imagens são bizarras. Eu sempre achei que uma imagem era só um bitmap tratado pixel a pixel e nunca tinha pensado que ela poderia ser vista como uma soma de frequências. Depois da aula de domínio da frequência descobri que formatos como o JPEG usam exatamente essa ideia para comprimir as imagens, eles guardam as frequências mais importantes e descartam detalhes que o olho quase não percebe. Isso explica como uma imagem 4K que baixei recentemente para um teste, com mais de 8 milhões de pixels, tinha só 12 MB.</p>
             <p>Pensando nisso, o que mais me impressiona é como somos criativos para fugir de um grande tempo de espera. Se fosse para processar cada pixel de uma imagem dessas um por um na CPU, aplicando um filtro grande, ia demorar demais. Então alguém pensou em levar a imagem para o domínio da frequência e trocar a convolução por uma multiplicação, alguém pensou em colocar a GPU para fazer milhares de pixels ao mesmo tempo, alguém pensou em comprimir guardando só as frequências que importam. Nenhum desses truques muda o problema, eles só encontram um caminho mais curto até a mesma resposta, e acho que isso resume bastante o que é computação.</p>
             <p>Além de tudo isso, queria ressaltar que jogos são uma coisa de outro mundo. Eles são a soma de tantos conhecimentos que eu fico me perguntando como conseguimos fazer eles existirem: computação visual e toda a pipeline gráfica, paralelismo, IA para os NPCs, redes se forem online, segurança para não deixar nada escapar, e tudo isso tem que rodar a no mínimo 60 FPS, o que dá uns 16 ms para gerar cada frame, e com uns 20 ms de ping, senão fica "injogável". Depois dessa matéria eu olho para um jogo e consigo imaginar um pouco do que está acontecendo por debaixo dos panos, e isso me deixa com ainda mais vontade de tentar desenvolver um de novo.</p>
+            <Musica nome="The World We Knew (Over and Over)" artista="Frank Sinatra" link="https://open.spotify.com/search/The%20World%20We%20Knew%20Frank%20Sinatra" capa="/capas/blog8.jfif" />
         </div>
     );
 }
